@@ -1,0 +1,21 @@
+# Flutter/Dart/Pub 產生的檔案
+.dart_tool/
+.packages
+build/
+.pub-cache/
+.pub/
+/build/
+
+# iOS/Android 原生編譯相關
+.idea/
+*.iml
+*.iws
+*.ipr
+*.class
+.gradle/
+local.properties
+/.flutter-plugins
+/.flutter-plugins-dependencies
+
+# Mac 系統隱藏檔 (以防萬一)
+.DS_Store
